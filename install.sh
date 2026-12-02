@@ -54,6 +54,7 @@ SKILL_FOLDERS=(
     "skills/load-handoff"
     "skills/task-graph"
     "skills/my-writing-style"
+    "skills/ship-upstream"
 )
 
 HARNESSES=(
